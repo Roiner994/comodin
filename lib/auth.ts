@@ -1,6 +1,7 @@
 import * as SecureStore from 'expo-secure-store';
 import { Platform } from 'react-native';
 import 'react-native-url-polyfill/auto';
+import * as WebBrowser from 'expo-web-browser';
 
 export type AppSession = {
   access_token: string;
@@ -98,10 +99,24 @@ async function login(path: string, body: object) {
 
 export const signInWithPassword = (email: string, password: string) => login('sign-in/email', { email, password });
 export const signUp = (email: string, password: string) => login('sign-up/email', { email, password, name: email });
-export const signInWithGoogleIdToken = (token: string) => login('sign-in/social', { provider: 'google', idToken: { token } });
 export async function startGoogleWeb() {
   const { data } = await request('sign-in/social', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ provider: 'google', callbackURL: `${window.location.origin}/auth-callback` }) });
   window.location.assign(data.url);
+}
+/** Google en la app nativa: Better Auth en el navegador del sistema y vuelta a comodin://auth-callback con la sesión. */
+export async function signInWithGoogleNative() {
+  const callbackURL = 'comodin://auth-callback';
+  const { data } = await request('sign-in/social', { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json', 'expo-origin': 'comodin://' }, body: JSON.stringify({ provider: 'google', callbackURL }) });
+  const proxy = `${API_URL}/api/auth/expo-authorization-proxy?authorizationURL=${encodeURIComponent(data.url)}`;
+  const result = await WebBrowser.openAuthSessionAsync(proxy, callbackURL);
+  if (result.type !== 'success') return null; // canceló
+  const cookie = new URL(result.url).searchParams.get('cookie');
+  const m = cookie?.match(/(?:__Secure-)?better-auth\.session_token=([^;]+)/);
+  if (!m) throw new Error('No active session');
+  const { data: sess, response } = await request('get-session', { credentials: 'omit', headers: { cookie: `${m[0].split(';')[0]}` } });
+  const token = response.headers.get('set-auth-token') || decodeURIComponent(m[1]);
+  if (!sess) throw new Error('No active session');
+  return save(convert(sess, token));
 }
 export async function completeGoogleWeb() {
   const { data, response } = await request('get-session', { credentials: 'include' });

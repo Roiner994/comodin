@@ -6,14 +6,9 @@ import { goalRoute, isGoal } from "@components/onboarding/goals";
 import { Colors } from "@constants/Colors";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "@hooks/useThemeColor";
-import { signInWithPassword, signUp, signInWithGoogleIdToken, startGoogleWeb } from "@lib/auth";
+import { signInWithPassword, signUp, signInWithGoogleNative, startGoogleWeb } from "@lib/auth";
 import { safeNext, savePendingReturn } from "@lib/authReturn";
 import { useStore } from "@store/useStore";
-import {
-  GoogleSignin,
-  isErrorWithCode,
-  statusCodes,
-} from "@react-native-google-signin/google-signin";
 import { Stack, useLocalSearchParams, useRouter } from "expo-router";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -36,18 +31,6 @@ const APPLE_SIGN_IN_ENABLED = false;
 export default function LoginScreen() {
   const { t } = useTranslation();
 
-  useEffect(() => {
-    if (Platform.OS !== "web") {
-      GoogleSignin.configure({
-        webClientId:
-          "721182632268-41uhb3lj14scl6i0de3ickrdp3as7fuh.apps.googleusercontent.com",
-        iosClientId:
-          "721182632268-5jbumntlanoqemr9ft2qf2undj7c1tor.apps.googleusercontent.com",
-        offlineAccess: true,
-        forceCodeForRefreshToken: true,
-      });
-    }
-  }, []);
 
 
   const router = useRouter();
@@ -125,37 +108,9 @@ export default function LoginScreen() {
 
     setLoading(true);
     try {
-      await GoogleSignin.hasPlayServices();
-      console.log('hasPlayServices')
-      const userInfo = await GoogleSignin.signIn();
-      console.log('userInfo', userInfo)
-      if (userInfo.data?.idToken) {
-        await signInWithGoogleIdToken(userInfo.data.idToken);
-      } else {
-        throw new Error("no ID token present!");
-      }
+      await signInWithGoogleNative();
     } catch (error: any) {
-      console.log('error', error)
-      if (isErrorWithCode(error)) {
-        switch (error.code) {
-          case statusCodes.SIGN_IN_CANCELLED:
-            // user cancelled the login flow
-            break;
-          case statusCodes.IN_PROGRESS:
-            // operation (e.g. sign in) is in progress already
-            break;
-          case statusCodes.PLAY_SERVICES_NOT_AVAILABLE:
-            // play services not available or outdated
-            Alert.alert(t("common.error"), "Play services not available");
-            break;
-          default:
-            // some other error happened
-            Alert.alert(t("common.error"), error.message);
-        }
-      } else {
-        // an error that's not related to google sign in occurred
-        Alert.alert(t("common.error"), error.message);
-      }
+      Alert.alert(t("common.error"), error.message);
     } finally {
       setLoading(false);
     }

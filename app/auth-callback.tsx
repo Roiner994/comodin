@@ -4,13 +4,15 @@ import { completeGoogleWeb } from '@lib/auth';
 import { takePendingReturn } from '@lib/authReturn';
 import { useRouter } from 'expo-router';
 import { useEffect } from 'react';
-import { ActivityIndicator } from 'react-native';
+import { ActivityIndicator, Platform } from 'react-native';
 
 export default function AuthCallback() {
   const colors = useTheme();
   const router = useRouter();
 
   useEffect(() => {
+    // En nativo la sesión la cierra openAuthSessionAsync; si el enlace abre esta ruta, solo se vuelve al inicio.
+    if (Platform.OS !== 'web') { router.replace('/'); return; }
     const p = takePendingReturn();
     completeGoogleWeb()
       .catch((error) => console.error(error))
