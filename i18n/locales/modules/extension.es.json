@@ -7,7 +7,7 @@
   "noExtensionBody": "Para guardar palabras desde cualquier página, instálala así:",
   "step1": "Abre chrome://extensions en tu navegador.",
   "step2": "Activa el «Modo de desarrollador».",
-  "step3": "Toca «Cargar descomprimida» y elige la carpeta flashcardia-extension.",
+  "step3": "Toca «Cargar descomprimida» y elige la carpeta comodin-extension.",
   "step4": "Vuelve aquí y toca «Volver a buscar».",
   "searchAgain": "Volver a buscar",
   "noSessionTitle": "Inicia sesión para conectar la extensión",

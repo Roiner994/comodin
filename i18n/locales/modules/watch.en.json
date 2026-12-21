@@ -1,6 +1,6 @@
 {
-  "title": "Watch with Flashcardia",
-  "entryTitle": "Watch with Flashcardia",
+  "title": "Watch with Comodín",
+  "entryTitle": "Watch with Comodín",
   "entryBody": "Watch your show and learn what you don't catch",
   "intro": "Put your show on the TV or computer, leave your phone next to you, and tap “What did they say?” when you miss something.",
   "back": "Back",
@@ -50,7 +50,7 @@
     },
     "denied": {
       "title": "Microphone permission is missing",
-      "body": "Allow the microphone for Flashcardia: in the browser, tap the lock next to the address; on the phone, open Settings. Then try again."
+      "body": "Allow the microphone for Comodín: in the browser, tap the lock next to the address; on the phone, open Settings. Then try again."
     },
     "service": {
       "title": "Speech recognition isn't responding",
@@ -136,7 +136,7 @@
       }
     },
     "useCompanion": "Use the companion",
-    "extensionHint": "On a computer you can also use the Flashcardia extension.",
+    "extensionHint": "On a computer you can also use the Comodín extension.",
     "webNoNative": "To play the video here I need to open it inside the app.",
     "howToTitle": "How it works",
     "step1": "Copy the link of an English YouTube video (in the YouTube app: Share → Copy link).",
@@ -179,7 +179,7 @@
       },
       "user_key_failed": {
         "title": "Your AI key didn't respond",
-        "body": "Check your key in \"AI & usage\" or use Flashcardia's."
+        "body": "Check your key in \"AI & usage\" or use Comodín's."
       },
       "camera_denied": {
         "title": "Camera permission is missing",

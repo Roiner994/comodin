@@ -1,4 +1,4 @@
-Lista de frases de Flashcardia (src/data/phrases.json)
+Lista de frases de Comodín (src/data/phrases.json)
 
 Parte de las entradas proviene de las categorias English phrasal verbs y English idioms de Wiktionary
 (https://en.wiktionary.org), disponibles bajo la licencia Creative Commons Atribucion-CompartirIgual 4.0

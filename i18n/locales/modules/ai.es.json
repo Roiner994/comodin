@@ -58,7 +58,7 @@
   },
   "connector": {
     "title": "Conectar Claude o ChatGPT",
-    "intro": "Usa tu Claude o ChatGPT para crear mazos desde tu material y practicar con tus palabras. Entras con tu cuenta de Flashcardia.",
+    "intro": "Usa tu Claude o ChatGPT para crear mazos desde tu material y practicar con tus palabras. Entras con tu cuenta de Comodín.",
     "address": "Dirección del conector",
     "copy": "Copiar",
     "copied": "Copiada",
@@ -66,13 +66,13 @@
     "claude": [
       "Abre claude.ai › Personalizar › Conectores.",
       "Toca “+ Agregar” › “Agregar conector personalizado” y pega la dirección.",
-      "Toca “Agregar” y entra con tu cuenta de Flashcardia. En el plan gratis puedes tener un conector propio."
+      "Toca “Agregar” y entra con tu cuenta de Comodín. En el plan gratis puedes tener un conector propio."
     ],
     "chatgptTitle": "En ChatGPT",
     "chatgpt": [
       "En chatgpt.com (web) abre Plugins.",
-      "Toca “+” › “Add custom MCP server”, ponle “Flashcardia” y pega la dirección.",
-      "Confirma el aviso, crea el plugin y entra con tu cuenta de Flashcardia. Depende de tu plan de ChatGPT."
+      "Toca “+” › “Add custom MCP server”, ponle “Comodín” y pega la dirección.",
+      "Confirma el aviso, crea el plugin y entra con tu cuenta de Comodín. Depende de tu plan de ChatGPT."
     ]
   },
   "limit": {

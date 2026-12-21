@@ -1,7 +1,7 @@
 /**
  * Bienvenida de primer arranque: 4 pantallas.
  * 1 Tus palabras · 2 Captura · 3 Practica · 4 ¿Dónde te encuentras con el inglés? (lleva a la primera acción).
- * Diseño: docs/specs/2026-12-14-bienvenida-design.md (fuera del repo, en ~/myBrain/flashcardia).
+ * Diseño: docs/specs/2026-12-14-bienvenida-design.md (fuera del repo, en ~/myBrain/comodin).
  */
 import { Ionicons } from "@expo/vector-icons";
 import { GoalPicker } from "@components/onboarding/GoalPicker";

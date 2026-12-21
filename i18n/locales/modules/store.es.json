@@ -17,7 +17,7 @@
     "confirmYes": "Sí, eliminar",
     "deleting": "Eliminando…",
     "deletedTitle": "Tu cuenta se eliminó",
-    "deletedBody": "Borramos tus datos. Gracias por haber usado Flashcardia.",
+    "deletedBody": "Borramos tus datos. Gracias por haber usado Comodín.",
     "deletedButton": "Ir al inicio",
     "retryDelete": "No se terminó de borrar. Vuelve a intentarlo.",
     "offline": "Sin conexión. Revisa tu internet y vuelve a intentarlo.",
@@ -64,7 +64,7 @@
     "more": "Más opciones"
   },
   "profile": {
-    "rate": "Valorar Flashcardia",
+    "rate": "Valorar Comodín",
     "rateAndroid": "Valorar en Google Play"
   }
 }

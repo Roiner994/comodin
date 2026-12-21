@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Levanta Flashcardia entero en tu máquina: API local + app web.
+# Levanta Comodín entero en tu máquina: API local + app web.
 # Uso (desde la raíz de la app): ./scripts/dev-local.sh [--reset]
 # Usuario de prueba: ver scripts/seed-local.js.
 set -euo pipefail
@@ -26,11 +26,11 @@ if [ "$#" -eq 1 ]; then
   rm -rf "$API_DIR/.wrangler/state"
 fi
 
-(cd "$API_DIR" && npx --no-install wrangler d1 migrations apply flashcardia --local --persist-to .wrangler/state)
+(cd "$API_DIR" && npx --no-install wrangler d1 migrations apply comodin --local --persist-to .wrangler/state)
 (cd "$API_DIR" && exec npx --no-install wrangler dev --port "$API_PORT" --persist-to .wrangler/state \
   --var BETTER_AUTH_SECRET:local-dev-only-not-a-secret \
   --var BETTER_AUTH_URL:http://localhost:3055 \
-  --var ADMIN_EMAILS:prueba@flashcardia.test \
+  --var ADMIN_EMAILS:prueba@comodin.test \
   --var APP_ORIGINS:http://localhost:8083) &
 API_PID=$!
 ENV_CREATED=0

@@ -37,8 +37,8 @@ export const ROUTES = {
 } as const;
 
 // --- Tiendas ---------------------------------------------------------------
-export const WEB_URL = process.env.EXPO_PUBLIC_WEB_URL || 'https://flashcardia.roiner123.workers.dev';
-export const SUPPORT_EMAIL = 'team.flashcardia@gmail.com';
+export const WEB_URL = process.env.EXPO_PUBLIC_WEB_URL || 'https://comodin.roiner123.workers.dev';
+export const SUPPORT_EMAIL = 'app.comodin.ingles@gmail.com';
 export const PLAY_PACKAGE = 'com.roiner.flashcardia';
 /** 1 = compilación de tienda (sin avisos de «próximamente»). */
 export const STORE_BUILD = process.env.EXPO_PUBLIC_STORE_BUILD === '1';

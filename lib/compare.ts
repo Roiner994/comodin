@@ -1,6 +1,6 @@
 /* eslint-disable */
 // @ts-nocheck
-// Comparación de lo escrito contra la línea objetivo (modo dictado). Port de flashcardia-extension/src/lib/compare.js
+// Comparación de lo escrito contra la línea objetivo (modo dictado). Port de comodin-extension/src/lib/compare.js
 // (mismo algoritmo que la evaluación de pronunciación de la API; «casi» = una letra de diferencia en palabras de 5+).
 
 var NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",

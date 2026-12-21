@@ -43,7 +43,7 @@ const codeFor = (status: number, apiError: string): ApiErrorCode => {
 };
 
 /**
- * Llama a la API de Flashcardia con la sesión del usuario.
+ * Llama a la API de Comodín con la sesión del usuario.
  * `body`: objeto (se manda como JSON) o FormData (se manda tal cual).
  * Lanza ApiError con un código; nunca devuelve una respuesta de error.
  */

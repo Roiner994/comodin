@@ -30,10 +30,10 @@
     "changePassword": "Change Password",
     "support": "Support",
     "helpCenter": "Help Center",
-    "rateApp": "Rate Flashcardia",
+    "rateApp": "Rate Comodín",
     "signOut": "Sign Out",
     "version": "version",
-    "madeWith": "Made with ✨ by Flashcardia",
+    "madeWith": "Made with ✨ by Comodín",
     "premiumMember": "Premium Member"
   },
   "editProfile": {
@@ -64,7 +64,7 @@
     "errorMessage": "Failed to update password"
   },
   "home": {
-    "title": "Flashcardia",
+    "title": "Comodín",
     "brandPart1": "Flashcard",
     "brandPart2": "ia",
     "dueToday": "Due Today",
@@ -214,7 +214,7 @@
   },
   "auth": {
     "welcomeBack": "Welcome Back",
-    "join": "Join Flashcardia",
+    "join": "Join Comodín",
     "signInSubtitle": "Sign in to sync your decks across devices.",
     "signUpSubtitle": "Create an account to start your learning journey.",
     "continueGoogle": "Continue with Google",

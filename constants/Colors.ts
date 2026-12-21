@@ -1,5 +1,5 @@
 /**
- * Paleta de Flashcardia, derivada del logo (docs/identidad/paleta.html).
+ * Paleta de Comodín, derivada del logo (docs/identidad/paleta.html).
  *
  * Marca: Tinta #24104F (fondo del ícono), Menta #5EEAD4 (la carta: acción y acierto),
  * Violeta #8B5CF6 (las líneas de movimiento: apoyo) y Sol #F5C542 (racha y logros, poca dosis).

@@ -4,7 +4,7 @@ import { useRouter } from "expo-router";
 import { useShareIntent } from "expo-share-intent";
 import { useEffect } from "react";
 
-/** Y4 (nativo): «Compartir → Flashcardia» desde la app de YouTube abre la pantalla con el video. */
+/** Y4 (nativo): «Compartir → Comodín» desde la app de YouTube abre la pantalla con el video. */
 export function ShareIntentHandler() {
   const router = useRouter();
   const { hasShareIntent, shareIntent, resetShareIntent } = useShareIntent();

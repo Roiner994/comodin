@@ -7,7 +7,7 @@
   "noExtensionBody": "To save words from any page, install it like this:",
   "step1": "Open chrome://extensions in your browser.",
   "step2": "Turn on \"Developer mode\".",
-  "step3": "Click \"Load unpacked\" and choose the flashcardia-extension folder.",
+  "step3": "Click \"Load unpacked\" and choose the comodin-extension folder.",
   "step4": "Come back here and click \"Search again\".",
   "searchAgain": "Search again",
   "noSessionTitle": "Sign in to connect the extension",

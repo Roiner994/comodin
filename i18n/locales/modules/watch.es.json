@@ -1,6 +1,6 @@
 {
-  "title": "Ver con Flashcardia",
-  "entryTitle": "Ver con Flashcardia",
+  "title": "Ver con Comodín",
+  "entryTitle": "Ver con Comodín",
   "entryBody": "Mira tu serie y aprende lo que no entiendes",
   "intro": "Pon tu serie en la TV o en la compu, deja el teléfono al lado y toca «¿Qué dijo?» cuando no entiendas algo.",
   "back": "Volver",
@@ -50,7 +50,7 @@
     },
     "denied": {
       "title": "Falta el permiso del micrófono",
-      "body": "Permite el micrófono para Flashcardia: en el navegador, toca el candado junto a la dirección; en el teléfono, ve a Ajustes. Luego vuelve a intentar."
+      "body": "Permite el micrófono para Comodín: en el navegador, toca el candado junto a la dirección; en el teléfono, ve a Ajustes. Luego vuelve a intentar."
     },
     "service": {
       "title": "El reconocimiento de voz no responde",
@@ -136,7 +136,7 @@
       }
     },
     "useCompanion": "Usar el acompañante",
-    "extensionHint": "En la compu también puedes usar la extensión de Flashcardia.",
+    "extensionHint": "En la compu también puedes usar la extensión de Comodín.",
     "webNoNative": "Para ver el video aquí necesito abrirlo dentro de la app.",
     "howToTitle": "Así funciona",
     "step1": "Copia el enlace de un video de YouTube en inglés (en la app de YouTube: Compartir → Copiar enlace).",
@@ -179,7 +179,7 @@
       },
       "user_key_failed": {
         "title": "Tu clave de IA no respondió",
-        "body": "Revisa tu clave en «IA y uso» o usa la de Flashcardia."
+        "body": "Revisa tu clave en «IA y uso» o usa la de Comodín."
       },
       "camera_denied": {
         "title": "Falta el permiso de la cámara",
