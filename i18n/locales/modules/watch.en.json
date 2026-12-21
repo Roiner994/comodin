@@ -1,0 +1,236 @@
+{
+  "title": "Watch with Flashcardia",
+  "entryTitle": "Watch with Flashcardia",
+  "entryBody": "Watch your show and learn what you don't catch",
+  "intro": "Put your show on the TV or computer, leave your phone next to you, and tap “What did they say?” when you miss something.",
+  "back": "Back",
+  "whatLabel": "What are you watching? (optional)",
+  "whatPlaceholder": "Friends S1E3",
+  "deckLabel": "Where should I save what you learn?",
+  "newDeck": "New deck “Watching: {{title}}”",
+  "newDeckNoTitle": "New deck “Watching: my show”",
+  "start": "Start",
+  "startPrecise": "Start in precise mode",
+  "modeTitle": "How it listens",
+  "modeDevice": "Fast (free)",
+  "modeDeviceHint": "Uses your device's speech recognition, live.",
+  "modePrecise": "Precise",
+  "modePreciseHint": "Sends short clips to an AI that copes better with music and effects. Counts toward your daily pronunciation limit.",
+  "privacy": "Audio is never saved.",
+  "listening": "Listening…",
+  "starting": "Opening the microphone…",
+  "preciseWorking": "Listening in clips of about 12 seconds…",
+  "waiting": "Waiting for someone to speak…",
+  "live": "Show live",
+  "liveOff": "Live view is off: I'm still listening.",
+  "whatSaid": "What did they say?",
+  "whatSaidEmpty": "I haven't heard any lines yet. Turn the TV up or move the phone closer.",
+  "recentTitle": "The last things I heard",
+  "tapHint": "Tap a word to see its meaning. Underlined text is a phrasal verb or expression.",
+  "keepListening": "Keep going",
+  "finish": "Finish",
+  "switchPrecise": "Try precise mode",
+  "switchDevice": "Back to fast mode",
+  "phraseOffer": "This word is part of “{{phrase}}”",
+  "savePhrase": "Save “{{phrase}}”",
+  "phraseSaved": "Phrase saved",
+  "deckNote": "Saved to “{{deck}}”, with the line and what you were watching.",
+  "summaryTitle": "What you saved",
+  "summaryEmpty": "You didn't save anything this time. When a word catches your eye, tap it.",
+  "summaryCount_one": "{{count}} new card",
+  "summaryCount_other": "{{count}} new cards",
+  "practice": "Practice what you saved",
+  "again": "Watch something else",
+  "goLogin": "Sign in",
+  "loginNeeded": "Sign in to save what you learn.",
+  "errors": {
+    "unsupported": {
+      "title": "This browser can't listen",
+      "body": "Use Chrome or Edge on a computer or Android, or Safari on iPhone. You can also try precise mode."
+    },
+    "denied": {
+      "title": "Microphone permission is missing",
+      "body": "Allow the microphone for Flashcardia: in the browser, tap the lock next to the address; on the phone, open Settings. Then try again."
+    },
+    "service": {
+      "title": "Speech recognition isn't responding",
+      "body": "This device's speech service isn't available. Try precise mode or try again in a moment."
+    },
+    "network": {
+      "title": "No connection",
+      "body": "Recognition needs the internet. Check your connection and try again."
+    },
+    "recorder": {
+      "title": "I couldn't record",
+      "body": "Make sure no other app is using the microphone and try again."
+    },
+    "daily_limit": {
+      "title": "You've hit today's limit",
+      "body": "Precise mode counts toward your daily pronunciation limit. Go back to fast mode or wait until tomorrow."
+    },
+    "not_logged_in": {
+      "title": "Your session expired",
+      "body": "Sign in again to continue."
+    },
+    "unknown": {
+      "title": "Something went wrong",
+      "body": "Try again. If it keeps happening, try precise mode."
+    }
+  },
+  "retry": "Try again",
+  "yt": {
+    "title": "YouTube with subtitles",
+    "entryTitle": "Watch a YouTube video",
+    "entryBody": "Paste the link and learn with dual subtitles",
+    "linkLabel": "Video link",
+    "linkPlaceholder": "https://www.youtube.com/watch?v=…",
+    "load": "Load video",
+    "loading": "Looking for the subtitles…",
+    "badLink": "That doesn't look like a YouTube link. Paste the video's link.",
+    "subtitles": "Subtitles",
+    "english": "English",
+    "spanish": "Spanish",
+    "show": "Show",
+    "blur": "Blurred",
+    "hide": "Hidden",
+    "revealHint": "Tap blurred text to see it for a moment.",
+    "noLine": "…",
+    "translating": "Translating…",
+    "dictation": "Dictation mode",
+    "dictationOff": "Leave dictation",
+    "dictationHint": "The video pauses after each line. Type what you heard and compare.",
+    "dictationType": "Type what you heard",
+    "dictationCheck": "Compare",
+    "dictationNext": "Next line",
+    "dictationReplay": "Hear it again",
+    "dictationScore": "You got {{score}}%",
+    "cinema": "Cinema",
+    "cinemaA11y": "Cinema mode: bigger video",
+    "subtitlesA11y": "Subtitle options",
+    "otherVideo": "Another video",
+    "viewInVideo": "Saved with a link to this second of the video.",
+    "errors": {
+      "no_captions": {
+        "title": "This video has no subtitles",
+        "body": "I can't read subtitles for this video. Try companion mode: the phone listens to the audio."
+      },
+      "no_english": {
+        "title": "No English subtitles",
+        "body": "This video has no English subtitles. Try companion mode: the phone listens to the audio."
+      },
+      "unavailable": {
+        "title": "I can't read this video",
+        "body": "It may be private, or YouTube won't let me read its subtitles from here. Try again, use companion mode, or the extension on a computer."
+      },
+      "fetch_failed": {
+        "title": "I couldn't get the subtitles",
+        "body": "YouTube didn't give them to me right now. Try again, or use companion mode."
+      },
+      "network": {
+        "title": "No connection",
+        "body": "Check your connection and try again."
+      },
+      "not_logged_in": {
+        "title": "Your session expired",
+        "body": "Sign in again to continue."
+      }
+    },
+    "useCompanion": "Use the companion",
+    "extensionHint": "On a computer you can also use the Flashcardia extension.",
+    "webNoNative": "To play the video here I need to open it inside the app.",
+    "howToTitle": "How it works",
+    "step1": "Copy the link of an English YouTube video (in the YouTube app: Share → Copy link).",
+    "step2": "Paste it above and tap “Load video”. You'll see English and Spanish subtitles under the video.",
+    "step3": "Tap any word in the subtitles to see what it means and save it to your deck.",
+    "tryExample": "Try a sample video"
+  },
+  "photo": {
+    "button": "Subtitle photo",
+    "hint": "Subtitle on the screen? Take a photo and tap its words.",
+    "reading": "Reading the subtitle…",
+    "title": "The subtitle says",
+    "only": "I showed only the subtitle and left the rest of the text out.",
+    "tap": "Tap a word to see what it means. Underlined text is a phrasal verb or an expression.",
+    "close": "Close",
+    "again": "Another photo",
+    "retry": "Try again",
+    "gallery": "Choose from gallery",
+    "back": "Close",
+    "errors": {
+      "no_text": {
+        "title": "I couldn't find an English subtitle",
+        "body": "Get closer, avoid glare, and keep the subtitle centered and sharp. Then take another photo."
+      },
+      "too_large": {
+        "title": "The photo is too big",
+        "body": "Take another photo or pick a smaller one (up to 4 MB)."
+      },
+      "network": {
+        "title": "No connection",
+        "body": "Check your internet and try again with the same photo."
+      },
+      "daily_limit": {
+        "title": "You reached today's photo limit",
+        "body": "You'll get new photos tomorrow. Meanwhile you can keep listening with \"What did they say?\"."
+      },
+      "not_logged_in": {
+        "title": "Your session expired",
+        "body": "Sign in again to read photos."
+      },
+      "user_key_failed": {
+        "title": "Your AI key didn't respond",
+        "body": "Check your key in \"AI & usage\" or use Flashcardia's."
+      },
+      "camera_denied": {
+        "title": "Camera permission is missing",
+        "body": "Turn it on in your phone's Settings or choose a photo from your gallery."
+      },
+      "unknown": {
+        "title": "I couldn't read the photo",
+        "body": "Try again. If it keeps failing, take another photo."
+      }
+    }
+  },
+  "subs": {
+    "have": "I have the subtitles",
+    "hint": "Upload a .srt or .vtt file of what you're watching. It stays on your phone: it's not sent anywhere. The phone only listens to find where you are.",
+    "lines_one": "{{count}} line",
+    "lines_other": "{{count}} lines",
+    "remove": "Remove",
+    "recentTitle": "Recently used",
+    "use": "Use",
+    "delete": "Delete",
+    "loaded": "Subtitles ready",
+    "modeHint": "With subtitles, listening is free. The precise mode is only used at the start or if I lose track.",
+    "searching": "Finding where you are…",
+    "synced": "Synced",
+    "clock": "No signal: following the clock",
+    "paused": "Paused? Tap to continue",
+    "noSession": "Without an account I can't re-sync with the precise mode: following the clock. Use \"I'm here\" or ±2 s.",
+    "limit": "You reached today's precise-mode limit: following the clock. Use \"I'm here\" or ±2 s.",
+    "noMic": "No microphone: tap the line you're at in the full list and adjust with ±2 s.",
+    "waiting": "Tap \"Full list\" to tell me where you are.",
+    "back2": "−2 s",
+    "fwd2": "+2 s",
+    "list": "Full list",
+    "listTitle": "Subtitles",
+    "here": "I'm here",
+    "translate": "Show translation",
+    "translating": "Translating…",
+    "translateLimit": "You reached today's translation limit.",
+    "translateError": "I couldn't translate. Try again.",
+    "photoJump": "The photo told me where you are.",
+    "noLines": "No lines to show yet.",
+    "errors": {
+      "empty": "The file is empty.",
+      "no_timing": "I found no timings in the file. Use a .srt or .vtt.",
+      "too_large": "The file is larger than 2 MB.",
+      "not_english": "It doesn't look English. Upload the English subtitles.",
+      "unreadable": "I couldn't read the file. Try another.",
+      "storage": "I couldn't save it for next time, but you can use it now."
+    }
+  },
+  "doubtful": "I didn't hear that well. Move the phone closer to the speaker",
+  "nearSpeakerTip": "Works best close to the speaker and without people talking.",
+  "tipOk": "Got it"
+}

@@ -1,0 +1,236 @@
+{
+  "title": "Ver con Flashcardia",
+  "entryTitle": "Ver con Flashcardia",
+  "entryBody": "Mira tu serie y aprende lo que no entiendes",
+  "intro": "Pon tu serie en la TV o en la compu, deja el teléfono al lado y toca «¿Qué dijo?» cuando no entiendas algo.",
+  "back": "Volver",
+  "whatLabel": "¿Qué vas a ver? (opcional)",
+  "whatPlaceholder": "Friends T1E3",
+  "deckLabel": "¿Dónde guardo lo que aprendas?",
+  "newDeck": "Mazo nuevo «Viendo: {{title}}»",
+  "newDeckNoTitle": "Mazo nuevo «Viendo: mi serie»",
+  "start": "Empezar",
+  "startPrecise": "Empezar en modo preciso",
+  "modeTitle": "Cómo escucha",
+  "modeDevice": "Rápido (gratis)",
+  "modeDeviceHint": "Usa el reconocimiento de voz de tu aparato, en vivo.",
+  "modePrecise": "Preciso",
+  "modePreciseHint": "Manda tramos cortos a una IA que entiende mejor la música y los efectos. Cuenta en tu tope diario de pronunciación.",
+  "privacy": "El audio no se guarda.",
+  "listening": "Escuchando…",
+  "starting": "Abriendo el micrófono…",
+  "preciseWorking": "Escuchando en tramos de unos 12 segundos…",
+  "waiting": "Esperando a que alguien hable…",
+  "live": "Ver en vivo",
+  "liveOff": "Vista en vivo apagada: igual sigo escuchando.",
+  "whatSaid": "¿Qué dijo?",
+  "whatSaidEmpty": "Todavía no oí frases. Sube el volumen de la TV o acerca el teléfono.",
+  "recentTitle": "Lo último que oí",
+  "tapHint": "Toca una palabra para ver su significado. Lo subrayado es un phrasal verb o una expresión.",
+  "keepListening": "Seguir",
+  "finish": "Terminar",
+  "switchPrecise": "Probar el modo preciso",
+  "switchDevice": "Volver al modo rápido",
+  "phraseOffer": "Esta palabra es parte de «{{phrase}}»",
+  "savePhrase": "Guardar «{{phrase}}»",
+  "phraseSaved": "Frase guardada",
+  "deckNote": "Se guarda en «{{deck}}», con la frase y lo que veías.",
+  "summaryTitle": "Esto guardaste",
+  "summaryEmpty": "No guardaste nada esta vez. Cuando una palabra te llame la atención, tócala.",
+  "summaryCount_one": "{{count}} tarjeta nueva",
+  "summaryCount_other": "{{count}} tarjetas nuevas",
+  "practice": "Practicar lo guardado",
+  "again": "Ver otra cosa",
+  "goLogin": "Iniciar sesión",
+  "loginNeeded": "Entra a tu cuenta para guardar lo que aprendas.",
+  "errors": {
+    "unsupported": {
+      "title": "Este navegador no puede escuchar",
+      "body": "Usa Chrome o Edge en la compu o en Android, o Safari en el iPhone. También puedes probar el modo preciso."
+    },
+    "denied": {
+      "title": "Falta el permiso del micrófono",
+      "body": "Permite el micrófono para Flashcardia: en el navegador, toca el candado junto a la dirección; en el teléfono, ve a Ajustes. Luego vuelve a intentar."
+    },
+    "service": {
+      "title": "El reconocimiento de voz no responde",
+      "body": "El servicio de voz de este aparato no está disponible. Prueba el modo preciso o vuelve a intentar en un momento."
+    },
+    "network": {
+      "title": "Sin conexión",
+      "body": "El reconocimiento necesita internet. Revisa tu conexión y vuelve a intentar."
+    },
+    "recorder": {
+      "title": "No pude grabar",
+      "body": "Revisa que ninguna otra app esté usando el micrófono y vuelve a intentar."
+    },
+    "daily_limit": {
+      "title": "Llegaste al tope de hoy",
+      "body": "El modo preciso cuenta en tu tope diario de pronunciación. Vuelve al modo rápido o espera a mañana."
+    },
+    "not_logged_in": {
+      "title": "Tu sesión venció",
+      "body": "Inicia sesión otra vez para seguir."
+    },
+    "unknown": {
+      "title": "Algo falló",
+      "body": "Vuelve a intentar. Si sigue, prueba el modo preciso."
+    }
+  },
+  "retry": "Volver a intentar",
+  "yt": {
+    "title": "YouTube con subtítulos",
+    "entryTitle": "Mirar un video de YouTube",
+    "entryBody": "Pega el enlace y aprende con subtítulos dobles",
+    "linkLabel": "Enlace del video",
+    "linkPlaceholder": "https://www.youtube.com/watch?v=…",
+    "load": "Cargar video",
+    "loading": "Buscando los subtítulos…",
+    "badLink": "Ese no parece un enlace de YouTube. Pega el enlace del video.",
+    "subtitles": "Subtítulos",
+    "english": "Inglés",
+    "spanish": "Español",
+    "show": "Ver",
+    "blur": "Borroso",
+    "hide": "Ocultar",
+    "revealHint": "Toca el texto borroso para verlo un momento.",
+    "noLine": "…",
+    "translating": "Traduciendo…",
+    "dictation": "Modo dictado",
+    "dictationOff": "Salir del dictado",
+    "dictationHint": "El video se pausa al terminar cada frase. Escribe lo que oíste y compara.",
+    "dictationType": "Escribe lo que oíste",
+    "dictationCheck": "Comparar",
+    "dictationNext": "Siguiente frase",
+    "dictationReplay": "Oír otra vez",
+    "dictationScore": "Acertaste {{score}}%",
+    "cinema": "Cine",
+    "cinemaA11y": "Modo Cine: video más grande",
+    "subtitlesA11y": "Opciones de subtítulos",
+    "otherVideo": "Otro video",
+    "viewInVideo": "Se guarda con el enlace a este segundo del video.",
+    "errors": {
+      "no_captions": {
+        "title": "Este video no tiene subtítulos",
+        "body": "No puedo leer subtítulos de este video. Prueba con el modo acompañante: el teléfono escucha el audio."
+      },
+      "no_english": {
+        "title": "No hay subtítulos en inglés",
+        "body": "Este video no trae subtítulos en inglés. Prueba con el modo acompañante: el teléfono escucha el audio."
+      },
+      "unavailable": {
+        "title": "No puedo leer este video",
+        "body": "Puede ser privado, o YouTube no me deja leer sus subtítulos desde aquí. Vuelve a intentar, usa el modo acompañante o la extensión en la compu."
+      },
+      "fetch_failed": {
+        "title": "No pude traer los subtítulos",
+        "body": "YouTube no me los dio ahora. Vuelve a intentar, o usa el modo acompañante."
+      },
+      "network": {
+        "title": "Sin conexión",
+        "body": "Revisa tu conexión y vuelve a intentar."
+      },
+      "not_logged_in": {
+        "title": "Tu sesión venció",
+        "body": "Inicia sesión otra vez para seguir."
+      }
+    },
+    "useCompanion": "Usar el acompañante",
+    "extensionHint": "En la compu también puedes usar la extensión de Flashcardia.",
+    "webNoNative": "Para ver el video aquí necesito abrirlo dentro de la app.",
+    "howToTitle": "Así funciona",
+    "step1": "Copia el enlace de un video de YouTube en inglés (en la app de YouTube: Compartir → Copiar enlace).",
+    "step2": "Pégalo arriba y toca «Cargar video». Verás los subtítulos en inglés y en español debajo del video.",
+    "step3": "Toca cualquier palabra del subtítulo para ver qué significa y guardarla en tu mazo.",
+    "tryExample": "Probar con un video de ejemplo"
+  },
+  "photo": {
+    "button": "Foto del subtítulo",
+    "hint": "¿Un subtítulo en la pantalla? Hazle una foto y toca sus palabras.",
+    "reading": "Leyendo el subtítulo…",
+    "title": "Esto dice el subtítulo",
+    "only": "Mostré solo el subtítulo; el resto del texto lo dejé fuera.",
+    "tap": "Toca una palabra para ver su significado. Lo subrayado es un phrasal verb o una expresión.",
+    "close": "Cerrar",
+    "again": "Otra foto",
+    "retry": "Volver a intentar",
+    "gallery": "Elegir de la galería",
+    "back": "Cerrar",
+    "errors": {
+      "no_text": {
+        "title": "No encontré un subtítulo en inglés",
+        "body": "Acércate, evita el reflejo y que el subtítulo quede centrado y nítido. Luego toma otra foto."
+      },
+      "too_large": {
+        "title": "La foto pesa demasiado",
+        "body": "Toma otra foto o elige una más chica (hasta 4 MB)."
+      },
+      "network": {
+        "title": "Sin conexión",
+        "body": "Revisa tu internet y vuelve a intentar con la misma foto."
+      },
+      "daily_limit": {
+        "title": "Llegaste al tope de fotos de hoy",
+        "body": "Mañana tendrás fotos nuevas. Mientras tanto puedes seguir escuchando con «¿Qué dijo?»."
+      },
+      "not_logged_in": {
+        "title": "Tu sesión venció",
+        "body": "Inicia sesión otra vez para leer fotos."
+      },
+      "user_key_failed": {
+        "title": "Tu clave de IA no respondió",
+        "body": "Revisa tu clave en «IA y uso» o usa la de Flashcardia."
+      },
+      "camera_denied": {
+        "title": "Falta el permiso de la cámara",
+        "body": "Actívalo en los Ajustes del teléfono o elige una foto de tu galería."
+      },
+      "unknown": {
+        "title": "No pude leer la foto",
+        "body": "Vuelve a intentar. Si sigue, toma otra foto."
+      }
+    }
+  },
+  "subs": {
+    "have": "Tengo los subtítulos",
+    "hint": "Sube un archivo .srt o .vtt de lo que ves. Se queda en tu teléfono: no se envía a ningún lado. El teléfono solo escucha para ubicar en qué parte vas.",
+    "lines_one": "{{count}} línea",
+    "lines_other": "{{count}} líneas",
+    "remove": "Quitar",
+    "recentTitle": "Usados hace poco",
+    "use": "Usar",
+    "delete": "Borrar",
+    "loaded": "Subtítulos listos",
+    "modeHint": "Con subtítulos, la escucha es gratis. Solo se usa el modo preciso al empezar o si pierdo el hilo.",
+    "searching": "Buscando en qué parte vas…",
+    "synced": "Sincronizado",
+    "clock": "Sin señal: sigo por reloj",
+    "paused": "¿Pausaste? Toca para seguir",
+    "noSession": "Sin sesión no puedo reenganchar con el modo preciso: sigo por reloj. Usa «voy aquí» o ±2 s.",
+    "limit": "Llegaste al tope del modo preciso hoy: sigo por reloj. Usa «voy aquí» o ±2 s.",
+    "noMic": "Sin micrófono: toca la línea donde vas en la lista completa y ajusta con ±2 s.",
+    "waiting": "Toca «Lista completa» para decirme dónde vas.",
+    "back2": "−2 s",
+    "fwd2": "+2 s",
+    "list": "Lista completa",
+    "listTitle": "Subtítulos",
+    "here": "voy aquí",
+    "translate": "Ver traducción",
+    "translating": "Traduciendo…",
+    "translateLimit": "Llegaste al tope de traducciones de hoy.",
+    "translateError": "No pude traducir. Vuelve a intentar.",
+    "photoJump": "Con la foto encontré dónde vas.",
+    "noLines": "Todavía no hay líneas para mostrar.",
+    "errors": {
+      "empty": "El archivo está vacío.",
+      "no_timing": "No encontré tiempos en el archivo. Sirve un .srt o .vtt.",
+      "too_large": "El archivo pesa más de 2 MB.",
+      "not_english": "No parece estar en inglés. Sube los subtítulos en inglés.",
+      "unreadable": "No pude leer el archivo. Prueba con otro.",
+      "storage": "No pude guardarlo para la próxima vez, pero puedes usarlo ahora."
+    }
+  },
+  "doubtful": "No lo oí bien. Acerca el teléfono al parlante",
+  "nearSpeakerTip": "Funciona mejor cerca del parlante y sin conversación.",
+  "tipOk": "Entendido"
+}
