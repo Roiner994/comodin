@@ -1,6 +1,6 @@
 # Esquema reconstruido desde el codigo (2026-12-05)
 
-Fuente de verdad: `migrations/000_base_schema.sql`. Esto NO es un volcado real. Rutas relativas a `flashcardia-app-pronunciation/` (app) y `flashcard-api/` (API).
+Fuente de verdad: `migrations/000_base_schema.sql`. Esto NO es un volcado real. Rutas relativas a `comodin-app-pronunciation/` (app) y `flashcard-api/` (API).
 
 ## Tablas
 **profiles** (000 la crea igual que 001+002; politicas y trigger de alta: 001/002)

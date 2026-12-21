@@ -1,6 +1,6 @@
 /* eslint-disable */
 // @ts-nocheck
-// Frases y phrasal verbs (puro). Port de flashcardia-extension/src/lib/phrases.js: misma lógica, misma lista
+// Frases y phrasal verbs (puro). Port de comodin-extension/src/lib/phrases.js: misma lógica, misma lista
 // (assets/data/phrases.json, Wiktionary CC BY-SA 4.0, ver PHRASES-LICENSE.txt). Sin IA.
 
 // Irregulares: forma -> lema (~90).

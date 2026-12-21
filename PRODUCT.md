@@ -32,7 +32,7 @@ Core loop: capture (readings, photo, later a YouTube/Netflix browser extension) 
 
 ## Brand Commitments
 
-- Name: **Flashcardia** (decided 2026-12-05; RealEnglishKit and others rejected).
+- Name: **Comodín** (decided 2026-12-05; RealEnglishKit and others rejected).
 - Personality: bold, "boss": speaking English with confidence, without asking permission.
 - The previous logo (three purple cards, mint lightning bolt, glow, sparkles, gradients) is NOT binding; the identity is being replaced in full (logo, icon, palette, typography, main screens).
 - Owner's standing design rules: no accent-colored stripes or borders on cards/columns/panels (no `border-top`/`border-left` accents, no side-stripes); no decorative gradients or glow; sober and clean.

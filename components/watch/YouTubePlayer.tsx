@@ -3,7 +3,7 @@ import { View } from "react-native";
 import { WebView, type WebViewMessageEvent } from "react-native-webview";
 import type { YouTubePlayerHandle, YouTubePlayerProps } from "./youtubePlayerTypes";
 
-const EMBED_BASE = process.env.EXPO_PUBLIC_WEB_URL || "https://flashcardia.roiner123.workers.dev";
+const EMBED_BASE = process.env.EXPO_PUBLIC_WEB_URL || "https://comodin.roiner123.workers.dev";
 
 /** Nativo: el reproductor de YouTube dentro de una WebView (misma API de iframe que en la web). */
 export const YouTubePlayer = forwardRef<YouTubePlayerHandle, YouTubePlayerProps>(function YouTubePlayer({ videoId, onTime, onError, radius = 12 }, ref) {

@@ -36,7 +36,7 @@ function waitForExtension(type: string, ms: number): Promise<ExtensionMessage | 
     const onMessage = (event: MessageEvent) => {
       if (event.source !== window || event.origin !== window.location.origin) return;
       const data = event.data as ExtensionMessage | null;
-      if (!data || data.source !== "flashcardia-extension" || data.type !== type) return;
+      if (!data || data.source !== "comodin-extension" || data.type !== type) return;
       finish(data);
     };
     const timer = setTimeout(() => finish(null), ms);
@@ -45,13 +45,13 @@ function waitForExtension(type: string, ms: number): Promise<ExtensionMessage | 
 }
 
 function post(message: Record<string, unknown>) {
-  window.postMessage({ source: "flashcardia-app", ...message }, window.location.origin);
+  window.postMessage({ source: "comodin-app", ...message }, window.location.origin);
 }
 
 async function pingExtension(): Promise<ExtensionMessage | null> {
   for (let i = 0; i < PING_TRIES; i++) {
-    const reply = waitForExtension("FLASHCARDIA_PONG", PING_WAIT_MS);
-    post({ type: "FLASHCARDIA_PING" });
+    const reply = waitForExtension("COMODIN_PONG", PING_WAIT_MS);
+    post({ type: "COMODIN_PING" });
     const pong = await reply;
     if (pong) return pong;
   }
@@ -108,8 +108,8 @@ function useConnectExtension() {
     setPhase("connecting");
     try {
       const { token_hash } = await apiFetch<{ token_hash: string }>("/api/extension/link", { method: "POST" });
-      const reply = waitForExtension("FLASHCARDIA_LINKED", LINK_WAIT_MS);
-      post({ type: "FLASHCARDIA_LINK", token_hash });
+      const reply = waitForExtension("COMODIN_LINKED", LINK_WAIT_MS);
+      post({ type: "COMODIN_LINK", token_hash });
       const linked = await reply;
       if (!alive.current) return;
       if (linked && linked.ok === true) {

@@ -5,10 +5,10 @@
 // API_URL es opcional y por defecto apunta a http://localhost:3055.
 //
 // Usuario de prueba local (solo existe en tu máquina):
-//   correo:      prueba@flashcardia.test
-//   contraseña:  flashcardia-local
-const TEST_EMAIL = 'prueba@flashcardia.test';
-const TEST_PASSWORD = 'flashcardia-local';
+//   correo:      prueba@comodin.test
+//   contraseña:  comodin-local
+const TEST_EMAIL = 'prueba@comodin.test';
+const TEST_PASSWORD = 'comodin-local';
 const DECK_TITLE = 'Travel';
 
 // La fonética va sin barras: la app las pone al mostrarla.
@@ -99,7 +99,7 @@ function localUrl() {
   // Libros: un segundo usuario («lector») sube dos libros cortos; «Prueba comunidad» se comparte y la cuenta
   // de prueba (administradora en local, ADMIN_EMAILS) lo aprueba; «Prueba revisión» queda esperando revisión.
   if (process.env.SEED_TEST_DECKS === '1') {
-    const READER_EMAIL = 'lector@flashcardia.test';
+    const READER_EMAIL = 'lector@comodin.test';
     let reader;
     try {
       reader = await request('/api/auth/sign-up/email', { method: 'POST', auth: true, body: { email: READER_EMAIL, password: TEST_PASSWORD, name: 'Lector de prueba' } });

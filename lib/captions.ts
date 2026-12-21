@@ -1,6 +1,6 @@
 /* eslint-disable */
 // @ts-nocheck
-// Subtítulos de YouTube -> líneas { i, start, end, en, es }. Port de flashcardia-extension/src/lib/tracks.js
+// Subtítulos de YouTube -> líneas { i, start, end, en, es }. Port de comodin-extension/src/lib/tracks.js
 // (buildLines, alignEs, isSilentLine, estimateOffset). La API ya trae las pistas como cues { start, end, text }.
 
 var MAX_WORDS = 10; // una línea de pista automática se cierra al llegar a 10 palabras

@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Flashcardia",
-    "slug": "flashcardia",
+    "name": "Comodín",
+    "slug": "comodin",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "flashcardia",
+    "scheme": "comodin",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": false,
@@ -48,16 +48,16 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Flashcardia lets you choose an image to pick out words from, add to a card or use as your profile picture.",
-          "cameraPermission": "Flashcardia uses the camera so you can take a photo of a page and it can pick out words for your flashcards.",
+          "photosPermission": "Comodín lets you choose an image to pick out words from, add to a card or use as your profile picture.",
+          "cameraPermission": "Comodín uses the camera so you can take a photo of a page and it can pick out words for your flashcards.",
           "microphonePermission": false
         }
       ],
       [
         "expo-speech-recognition",
         {
-          "microphonePermission": "Flashcardia uses the microphone to check your pronunciation and to listen to the series you are watching. Your voice is processed and not stored unless you save a recording to a card.",
-          "speechRecognitionPermission": "Flashcardia turns what you say into text to check your pronunciation."
+          "microphonePermission": "Comodín uses the microphone to check your pronunciation and to listen to the series you are watching. Your voice is processed and not stored unless you save a recording to a card.",
+          "speechRecognitionPermission": "Comodín turns what you say into text to check your pronunciation."
         }
       ],
       "@react-native-google-signin/google-signin",
@@ -75,13 +75,13 @@
       [
         "expo-audio",
         {
-          "microphonePermission": "Flashcardia uses the microphone to check your pronunciation and to listen to the series you are watching. Your voice is processed and not stored unless you save a recording to a card."
+          "microphonePermission": "Comodín uses the microphone to check your pronunciation and to listen to the series you are watching. Your voice is processed and not stored unless you save a recording to a card."
         }
       ],
       "expo-font",
       "expo-image",
       "expo-localization",
-      ["expo-secure-store", { "faceIDPermission": "Flashcardia does not use Face ID; this text is only required by the system library that stores your sign-in on this device." }],
+      ["expo-secure-store", { "faceIDPermission": "Comodín does not use Face ID; this text is only required by the system library that stores your sign-in on this device." }],
       "expo-asset",
       "expo-status-bar",
       [

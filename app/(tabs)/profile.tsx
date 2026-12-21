@@ -112,7 +112,7 @@ export default function ProfileScreen() {
         color={colors.textSecondary}
         colors={colors}
         styles={styles}
-        onPress={() => Linking.openURL(`mailto:${SUPPORT_EMAIL}?subject=Flashcardia%20Support`)}
+        onPress={() => Linking.openURL(`mailto:${SUPPORT_EMAIL}?subject=Comod%C3%ADn%20Support`)}
       />
       <View style={styles.divider} />
       <SettingItem

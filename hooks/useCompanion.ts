@@ -27,7 +27,7 @@ interface PushMeta {
     doubtful?: boolean;
 }
 
-const KEEP_AWAKE_TAG = 'flashcardia-companion';
+const KEEP_AWAKE_TAG = 'comodin-companion';
 const MAX_HEARD = 50;
 const CHUNK_MS = 12000;
 const MAX_QUICK_FAILS = 5;

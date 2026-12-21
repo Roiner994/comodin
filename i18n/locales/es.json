@@ -30,10 +30,10 @@
     "changePassword": "Cambiar Contraseña",
     "support": "Soporte",
     "helpCenter": "Centro de Ayuda",
-    "rateApp": "Valorar Flashcardia",
+    "rateApp": "Valorar Comodín",
     "signOut": "Cerrar Sesión",
     "version": "versión",
-    "madeWith": "Hecho con ✨ por Flashcardia",
+    "madeWith": "Hecho con ✨ por Comodín",
     "premiumMember": "Miembro Premium"
   },
   "editProfile": {
@@ -64,7 +64,7 @@
     "errorMessage": "Error al actualizar contraseña"
   },
   "home": {
-    "title": "Flashcardia",
+    "title": "Comodín",
     "brandPart1": "Flashcard",
     "brandPart2": "ia",
     "dueToday": "Para Hoy",
@@ -214,7 +214,7 @@
   },
   "auth": {
     "welcomeBack": "Bienvenido de Nuevo",
-    "join": "Únete a Flashcardia",
+    "join": "Únete a Comodín",
     "signInSubtitle": "Inicia sesión para sincronizar tus mazos.",
     "signUpSubtitle": "Crea una cuenta para comenzar tu viaje.",
     "continueGoogle": "Continuar con Google",
