@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-API_DIR="${FLASHCARD_API_DIR:-../flashcard-api}"
+API_DIR="${FLASHCARD_API_DIR:-../comodin-api}"
 API_PORT="${API_PORT:-3055}"
 WEB_PORT="${WEB_PORT:-8083}"
 ENV_LOCAL=".env.local"

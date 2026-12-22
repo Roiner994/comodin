@@ -39,7 +39,7 @@ export const ROUTES = {
 // --- Tiendas ---------------------------------------------------------------
 export const WEB_URL = process.env.EXPO_PUBLIC_WEB_URL || 'https://comodin.roiner123.workers.dev';
 export const SUPPORT_EMAIL = 'app.comodin.ingles@gmail.com';
-export const PLAY_PACKAGE = 'com.roiner.flashcardia';
+export const PLAY_PACKAGE = 'com.roiner.comodin';
 /** 1 = compilación de tienda (sin avisos de «próximamente»). */
 export const STORE_BUILD = process.env.EXPO_PUBLIC_STORE_BUILD === '1';
 /** 1 = oculta YouTube (y el dictado, que vive ahí). Por defecto visible. */
