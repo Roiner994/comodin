@@ -99,9 +99,9 @@ async function login(path: string, body: object) {
 
 export const signInWithPassword = (email: string, password: string) => login('sign-in/email', { email, password });
 export const signUp = (email: string, password: string) => login('sign-up/email', { email, password, name: email });
+/** Google en la web: navegación de primer nivel por la API (las cookies no viajan entre sitios desde un fetch). */
 export async function startGoogleWeb() {
-  const { data } = await request('sign-in/social', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ provider: 'google', callbackURL: `${window.location.origin}/auth-callback` }) });
-  window.location.assign(data.url);
+  window.location.assign(`${API_URL}/api/google/start?to=${encodeURIComponent(`${window.location.origin}/auth-callback`)}`);
 }
 /** Google en la app nativa: Better Auth en el navegador del sistema y vuelta a comodin://auth-callback con la sesión. */
 export async function signInWithGoogleNative() {
@@ -119,9 +119,13 @@ export async function signInWithGoogleNative() {
   return save(convert(sess, token));
 }
 export async function completeGoogleWeb() {
-  const { data, response } = await request('get-session', { credentials: 'include' });
-  const token = response.headers.get('set-auth-token');
-  if (!data || !token) throw new Error('No active session');
+  const hash = new URLSearchParams(window.location.hash.slice(1));
+  const fromHash = hash.get('token');
+  if (window.location.hash) window.history.replaceState(null, '', window.location.pathname + window.location.search);
+  if (!fromHash) throw new Error('No active session');
+  const { data, response } = await request('get-session', { credentials: 'omit', headers: { Authorization: `Bearer ${fromHash}` } });
+  const token = response.headers.get('set-auth-token') || fromHash;
+  if (!data) throw new Error('No active session');
   return save(convert(data, token));
 }
 export async function changePassword(currentPassword: string, newPassword: string) {
