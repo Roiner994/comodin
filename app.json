@@ -11,7 +11,9 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.roiner.comodin",
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSSpeechRecognitionUsageDescription": "Comodín turns what you say into text to check your pronunciation.",
+        "NSMicrophoneUsageDescription": "Comodín uses the microphone to check your pronunciation and to listen to the series you are watching. Your voice is processed and not stored unless you save a recording to a card."
       }
     },
     "android": {
@@ -23,8 +25,11 @@
       "predictiveBackGestureEnabled": false,
       "softwareKeyboardLayoutMode": "resize",
       "permissions": [
-        "android.permission.RECORD_AUDIO",
-        "android.permission.CAMERA"
+        "android.permission.CAMERA",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.RECORD_AUDIO"
       ],
       "blockedPermissions": [
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -80,7 +85,12 @@
       "expo-font",
       "expo-image",
       "expo-localization",
-      ["expo-secure-store", { "faceIDPermission": "Comodín does not use Face ID; this text is only required by the system library that stores your sign-in on this device." }],
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": "Comodín does not use Face ID; this text is only required by the system library that stores your sign-in on this device."
+        }
+      ],
       "expo-asset",
       "expo-status-bar",
       [
@@ -102,7 +112,31 @@
       "reactCompiler": true
     },
     "extra": {
-      "router": {}
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "build": {
+          "experimental": {
+            "ios": {
+              "appExtensions": [
+                {
+                  "targetName": "ShareExtension",
+                  "bundleIdentifier": "com.roiner.comodin.share-extension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.roiner.comodin"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "projectId": "a9161155-e813-4963-8963-db9dd6a6b018"
+      }
     },
     "runtimeVersion": {
       "policy": "fingerprint"
@@ -113,6 +147,7 @@
     },
     "locales": {
       "es": "./assets/locales/ios.es.json"
-    }
+    },
+    "owner": "roiner"
   }
 }

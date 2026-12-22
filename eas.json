@@ -17,12 +17,16 @@
       "android": {
         "buildType": "apk"
       },
-      "channel": "preview"
+      "channel": "preview",
+      "env": {
+        "EXPO_PUBLIC_FLASHCARD_API_URL": "https://comodin-api.roiner123.workers.dev"
+      }
     },
     "production": {
       "channel": "production",
       "env": {
-        "EXPO_PUBLIC_STORE_BUILD": "1"
+        "EXPO_PUBLIC_STORE_BUILD": "1",
+        "EXPO_PUBLIC_FLASHCARD_API_URL": "https://comodin-api.roiner123.workers.dev"
       },
       "autoIncrement": true,
       "android": {
